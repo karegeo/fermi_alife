@@ -15,6 +15,7 @@ description: A project applying the Fermi Paradox and the Great Filter framework
 **Jump to:**
 [About](#about) ·
 [The paper in brief](#the-paper-in-brief) ·
+[Where the project sits](#where-the-project-sits-in-the-current-debate) ·
 [Why ALife &amp; SETI](#why-alife-matters-for-seti) ·
 [Great Filters for ALife](#great-filters-for-artificial-life) ·
 [Emergence equation](#an-artificial-life-emergence-equation) ·
@@ -44,8 +45,12 @@ and SETI offers a productive lens on what is going on.
 > Conference 2025*, Kyoto, Japan, 6–10 October 2025, p. 11. ASME.
 > DOI:&nbsp;[10.1162/ISAL.a.839](https://doi.org/10.1162/ISAL.a.839)
 
-Updated versions of the paper and the accompanying presentation will be
-linked here as they become available.
+**Presentation (ALIFE 2025):**
+[watch on YouTube](https://www.youtube.com/watch?v=Pwt7ansjZ_Q&t=607s)
+(the talk starts at 10:07).
+
+An updated version of the paper will be linked here when it is
+available.
 
 *Tags: Astrobiology · SETI · Artificial Life · Fermi Paradox · Great Filter · Digital Abiogenesis.*
 
@@ -77,6 +82,36 @@ Three main hypotheses are explored:
 These possibilities are not mutually exclusive. Each suggests distinct
 research priorities — experimental environments, safety protocols, and
 formal criteria for recognizing emergent systems.
+
+## Where the project sits in the current debate
+
+Recent work on AI and the Great Silence maps onto the project's three
+hypotheses:
+
+- **Rare.** Vickers, Cowie & McMahon (2026) argue that the silence is
+  explained at least as well by *evolutionary* bottlenecks — the rarity
+  of abiogenesis or of complex intelligence — as by AI. This is the
+  astrobiological counterpart of the *digital abiogenesis is rare*
+  hypothesis: the filter lies early, in getting open-ended,
+  evolvable replicators at all.
+- **Dangerous.** Garrett (2024) proposes that AI is itself the Great
+  Filter, cutting technological civilizations short before they become
+  multiplanetary. This parallels the *digital abiogenesis is dangerous*
+  hypothesis, with the same anthropic twist: observers should expect
+  to find themselves *before* the transition.
+- **Expansion, but unseen.** Kipping (2026) shows that, once cosmic
+  expansion is included, self-propagating probes starting even rarely
+  should by now have reached a large fraction of the Universe —
+  sharpening the Hart–Tipler problem for any filter that lets
+  replicators out. Ivliev (2026) offers one exit: post-threshold AI
+  expansion may be real but *quiet*. Both turn the question into one
+  about the detectability and dynamics of artificial replicators,
+  which is where ALife models can contribute directly.
+
+The project's contribution is to apply the same framework to *our own*
+computational substrates. Here the "Great Silence" — the absence of
+spontaneous open-ended digital life — can be examined experimentally,
+rather than only inferred from an empty sky.
 
 ## Why ALife matters for SETI
 
@@ -330,6 +365,17 @@ the repository.
   coverage: A. Tomaswick, *The rise of space AI might explain the
   Fermi paradox*, Phys.org / Universe Today, 29 June 2026,
   [phys.org/news/2026-06-space-ai-fermi-paradox.html](https://phys.org/news/2026-06-space-ai-fermi-paradox.html)
+- **Kipping, D.** (2026). *The Cosmological Hart-Tipler Conjecture.*
+  arXiv:2606.04044 — a deliberately minimal three-parameter model
+  (spawn rate, propagation speed, start time) of self-propagating
+  artificial "infections" such as von Neumann probes across
+  cosmological volumes. Accounting for cosmic expansion, roughly half
+  the Universe would be infected by today for propagation at 0.1c
+  starting 4.5 Gyr after the Big Bang, if the spawn rate exceeds about
+  one per million galaxies; discusses anthropic and fine-tuning
+  implications.
+  [arxiv.org/abs/2606.04044](https://arxiv.org/abs/2606.04044) ·
+  coverage: [Phys.org, June 2026](https://phys.org/news/2026-06-david-kipping-advanced-life-universe.html)
 - **Vickers, P., Cowie, C., & McMahon, S.** (December 2026). *The search
   for intelligent aliens has yielded nothing. Some think hostile AI is
   to blame, but evolution provides other clues.* The Conversation —
@@ -353,7 +399,7 @@ the repository.
 ### Authors with broadly relevant work
 
 - **David Kipping** — exoplanets and Bayesian reasoning about the
-  emergence of life.
+  emergence of life; see also Kipping (2026) above.
 - **Clément Vidal** — cosmological evolution, high-energy astrobiology.
 - **Milan M. Ćirković** — the Fermi paradox, post-biological evolution,
   observation-selection effects.
