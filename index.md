@@ -46,8 +46,7 @@ and SETI offers a productive lens on what is going on.
 > DOI:&nbsp;[10.1162/ISAL.a.839](https://doi.org/10.1162/ISAL.a.839)
 
 **Presentation (ALIFE 2025):**
-[watch on YouTube](https://www.youtube.com/watch?v=Pwt7ansjZ_Q&t=607s)
-(the talk starts at 10:07).
+[watch on YouTube](https://www.youtube.com/watch?v=Pwt7ansjZ_Q).
 
 An updated version of the paper will be linked here when it is
 available.
@@ -326,6 +325,17 @@ the repository.
 
 - **Rees, Sir Martin** (UK Astronomer Royal). *Why First Contact Could
   Be With Artificial Life.* SETI League editorial —
+  argues that we are near the end of Darwinian evolution while the
+  technological evolution of intelligence is only beginning: unlike
+  brains, electronic intelligence faces no chemical or metabolic size
+  limits, may prefer zero-g deep space to planets, and could persist
+  for billions of years. "Organic" human-level intelligence is
+  "generically, just a brief interlude before the machines take
+  over", so any ET we detect is likely to be electronic, off-planet,
+  and with intentions we cannot fathom. Post-human evolution by
+  "secular intelligent design" need not be aggressive or
+  expansionist, so the many Earth-like planets need not worsen the
+  Fermi paradox.
   [setileague.org/editor/Rees.htm](https://www.setileague.org/editor/Rees.htm)
 - **Rees, M., & Livio, M.** (2024). *Most Aliens May Be Artificial
   Intelligence, Not Life as We Know It.* Scientific American — argues

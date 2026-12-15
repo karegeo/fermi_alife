@@ -13,7 +13,7 @@ In *ALIFE 2025: Ciphers of Life — Proceedings of the Artificial Life
 Conference 2025*, Kyoto, Japan, 6–10 October 2025, p. 11. ASME.
 DOI: [10.1162/ISAL.a.839](https://doi.org/10.1162/ISAL.a.839)
 
-**Presentation (ALIFE 2025):** <https://www.youtube.com/watch?v=Pwt7ansjZ_Q&t=607s>
+**Presentation (ALIFE 2025):** <https://www.youtube.com/watch?v=Pwt7ansjZ_Q>
 
 An updated version of the paper will be linked from the site when it is
 available.
