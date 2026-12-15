@@ -7,7 +7,7 @@ description: A project applying the Fermi Paradox and the Great Filter framework
 <p style="font-size:0.9rem; color:#666; margin: 0 0 1rem;">
   &larr; <a href="https://karegeo.github.io/">karegeo.github.io</a>
   (main page) &nbsp;·&nbsp;
-  <strong>Last updated:</strong> 18 May 2026, 05:08 UTC
+  <strong>Last updated:</strong> 15 December 2026
 </p>
 
 > *"Where is everybody?"* &mdash; Enrico Fermi
@@ -113,6 +113,15 @@ an evolving, learning probe *aligned* over interstellar distances is hard
 — "deadly probes" are easier to make than diplomatic ones. From this
 angle the first contact is plausibly *between* such automated missions,
 not directly between two evolved chemical lifeforms.
+
+A recent variant is the **"quiet expansion" filter** (Ivliev 2026): once
+a civilization crosses an *AI-cosmoindustry* threshold, loud,
+megastructure-building expansion stops being rational, but expansion
+continues through low-mass, AI-managed probes and seed systems that
+are hard to detect. On this view the silence reflects *how* automated
+expansion looks, not its absence — which makes the detectability of
+artificial replicators an ALife question as much as an astronomical
+one.
 
 ## Great Filters for Artificial Life
 
@@ -300,6 +309,40 @@ the repository.
   creators yet also completely non-expansionist after that point.
   [lesswrong.com/posts/jJPTRextDe3chGjho/rare-ai-and-the-fermi-paradox](https://www.lesswrong.com/posts/jJPTRextDe3chGjho/rare-ai-and-the-fermi-paradox)
 
+### AI and the Great Silence: recent debate
+
+- **Garrett, M. A.** (2024). *AI may be to blame for our failure to make
+  contact with alien civilisations.* The Conversation — popular
+  summary of the Acta Astronautica paper above: AI (and then ASI) may
+  arise before a civilization becomes multiplanetary, capping
+  technological lifetimes at under ~200 years.
+  [theconversation.com/ai-may-be-to-blame-for-our-failure-to-make-contact-with-alien-civilisations-227270](https://theconversation.com/ai-may-be-to-blame-for-our-failure-to-make-contact-with-alien-civilisations-227270)
+- **Ivliev, S.** (2026). *Autonomous AI-Cosmoindustry and the Quiet
+  Expansion Filter: A Threshold-Based Resolution of the Fermi Paradox.*
+  arXiv:2606.13914 (submitted to Acta Astronautica) — past an
+  AI-driven industrial threshold, expansion continues, but quietly,
+  via low-mass AI-managed probes rather than visible megastructures;
+  estimates a single post-threshold civilization could saturate its
+  reachable stellar neighbourhood in ~10⁷ years. Builds on S. Popov's
+  argument that a rational AI would treat space expansion as risk
+  management. A conceptual proposal, not an observational result.
+  [arxiv.org/abs/2606.13914](https://arxiv.org/abs/2606.13914) ·
+  coverage: A. Tomaswick, *The rise of space AI might explain the
+  Fermi paradox*, Phys.org / Universe Today, 29 June 2026,
+  [phys.org/news/2026-06-space-ai-fermi-paradox.html](https://phys.org/news/2026-06-space-ai-fermi-paradox.html)
+- **Vickers, P., Cowie, C., & McMahon, S.** (December 2026). *The search
+  for intelligent aliens has yielded nothing. Some think hostile AI is
+  to blame, but evolution provides other clues.* The Conversation —
+  replies to the AI-as-Great-Filter idea: the silence does not show
+  that AI destroys civilizations; evolutionary bottlenecks (the rarity
+  of abiogenesis or of complex intelligence) explain it at least as
+  well, and the human drive to build AI, nuclear weapons, and to
+  explore space owes as much to biological, social, cultural and
+  environmental contingencies as to intelligence itself. Also warns
+  that Earth's single, selection-biased history cannot tell us how
+  common life or intelligence is.
+  [theconversation.com/…-293240](https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240)
+
 ### Workshops and symposia
 
 - ***Synthesizing Existence: ALife, AI, and the Fermi Paradox Workshop***
@@ -329,6 +372,6 @@ You can also share this page with the QR code below:
 ---
 
 *This site is a living document and is under active construction.*
-*Last updated: 18 May 2026, 05:08 UTC.*
+*Last updated: 15 December 2026.*
 
 [&larr; Back to karegeo.github.io](https://karegeo.github.io/)
